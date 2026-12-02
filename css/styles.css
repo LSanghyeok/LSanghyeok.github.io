@@ -88,6 +88,7 @@ strong { font-weight: 600; }
 .timeline-item { display: grid; grid-template-columns: 34px 84px minmax(0, 1fr); align-items: start; gap: 20px; padding-block: 20px; border-bottom: 1px solid var(--line); }
 .timeline-item time { padding-top: 2px; color: var(--muted); font-size: 12px; }
 .news-logo { width: 84px; height: 44px; object-fit: contain; object-position: center; }
+.aaai-27-logo { background: #213754; padding: 3px; }
 .timeline-item p { margin-bottom: 6px; font-size: 14px; }
 .timeline-item p:last-child { margin-bottom: 0; }
 .news-note { display: inline-block; margin-left: 6px; color: var(--muted); font-size: 12px; }

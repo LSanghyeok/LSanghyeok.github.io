@@ -4,6 +4,8 @@
 - Captured: 2026-10-05
 - Platform: Google Sites
 
+On 2026-12-02, the author confirmed both AAAI 2027 acceptances and supplied the author lists. The November news date follows the November 30 notification in the [conference timetable](https://aaai.org/conference/aaai/aaai-27/). The news entry embeds the [official conference mark](https://aaai.org/wp-content/uploads/2026/03/AAAI-27_Logo_Mark_White-300x280.png) from AAAI.
+
 ## Core pages rebuilt
 
 | Source page | Static page |
