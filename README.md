@@ -42,7 +42,7 @@ The POWR visitor counter may not render when `index.html` is opened directly wit
 5. List accepted workshop papers above preprints in the downloadable CV.
 6. Update related acceptance news in `index.html` when appropriate.
 
-The homepage's selected publications section is reserved for papers where Sanghyeok Lee is the first author or is explicitly marked as an equal-contribution co-first author. Keep the same reverse chronological order when updating it, but do not display author-role labels in the list.
+The homepage's selected publications section generally features papers where Sanghyeok Lee is the first author or is explicitly marked as an equal-contribution co-first author, plus author-requested selections such as DocPrune and TabFlash. Keep the same reverse chronological order when updating it, but do not display author-role labels in the list.
 
 ### CV
 
