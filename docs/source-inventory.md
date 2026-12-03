@@ -27,7 +27,7 @@ On 2026-12-02, the author confirmed both AAAI 2027 acceptances and supplied the 
 
 ## Draft boundaries
 
-- On 2026-12-03, the user supplied the final Pegasus 1.6 news wording, highlighting new egocentric capabilities and confirming this as their first product release with the team at TwelveLabs.
+- On 2026-12-03, the author described Pegasus 1.6 as their first product release at TwelveLabs and supplied the [Pegasus 1.6 artwork](https://website-assets.twelvelabs.io/images/V5NznL7Nt6W9Mm7jpLgqrD4E.png?width=4096) for the release item. The thumbnail crops the TwelveLabs-hosted artwork around the Pegasus wordmark.
 - On 2026-12-03, a brief Pegasus 1.6 release item was added to Featured news at the user's request, reusing the local TwelveLabs logo. The October 6, 2026 release date was verified against https://docs.twelvelabs.io/docs/get-started/release-notes/2026/10/6 and the linked announcement at https://www.twelvelabs.io/blog/whats-new-pegasus-1.6 (accessed 2026-12-03).
 - On 2026-12-03, DocPrune (CVPR 2026) and TabFlash (AAAI 2026) were added to the homepage's selected publications at the user's request. Titles, venues, official paper links, and TabFlash's code link reuse the existing entries in `publications.html`. These are explicitly requested exceptions to the first-author/co-first-author selection guideline; existing selections were retained.
 - On 2026-11-26, the user specified the role line `ML Research Scientist · Pegasus, TwelveLabs`. The homepage role line, biography, September 2026 joining news, page descriptions, web CV experience, and PDF CV header/summary/experience were synchronized with this wording.

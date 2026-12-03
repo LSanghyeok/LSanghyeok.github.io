@@ -89,6 +89,7 @@ strong { font-weight: 600; }
 .timeline-item time { padding-top: 2px; color: var(--muted); font-size: 12px; }
 .news-logo { width: 84px; height: 44px; object-fit: contain; object-position: center; }
 .aaai-27-logo { background: #213754; padding: 3px; }
+.pegasus-release-art { background: #000 url("https://website-assets.twelvelabs.io/images/V5NznL7Nt6W9Mm7jpLgqrD4E.png?width=4096") center 51% / 310% auto no-repeat; }
 .timeline-item p { margin-bottom: 6px; font-size: 14px; }
 .timeline-item p:last-child { margin-bottom: 0; }
 .news-note { display: inline-block; margin-left: 6px; color: var(--muted); font-size: 12px; }
